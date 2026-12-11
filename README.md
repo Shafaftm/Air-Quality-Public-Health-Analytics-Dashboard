@@ -125,7 +125,7 @@ The Looker Studio report (`1280 × 800 px`) is organized into **five interactive
 * **Visuals & Purpose:** Total deaths & ISPA KPI scorecards, geographic map of hospital respiratory case volume, Under-5 vs. Over-60 ISPA bar chart across PM2.5 tiers, and multi-disease dose-response curve.
 * **Key Insights:**
   * Across the 27 referral hospitals, **411,284 ISPA cases** (under-5 & over-60) and **54,630 deaths** were recorded (~7.5 ISPA cases per death).
-  * Daily ISPA admissions per hospital rise monotonically with PM2.5: **toddlers (under-5)** jump **4.4X** from **3.2** (PM2.5 <= 15) to **6.3$** (15–55) and **14.1** (>55 \mu g/m^3), while **elderly (over-60)** rise **4.0X** from **4.1** to **7.8** and **16.6** cases/day.
+  * Daily ISPA admissions per hospital rise monotonically with PM2.5: **toddlers (under-5)** jump **4.4X** from **3.2** (PM2.5 <= 15) to **6.3$** (15–55) and **14.1** (>55 mu g/m^3), while **elderly (over-60)** rise **4.0X** from **4.1** to **7.8** and **16.6** cases/day.
   * Asthma, ISPA, and COPD cases climb up to **~5X higher** at PM2.5 >= 100 mu g/m^3 compared to the 0–10 mu g/m^3 baseline, whereas cardiovascular admissions exhibit a gentler slope. *(Note: Findings represent observational facility-level associations rather than individual causal proof.)*
 
 ### Page 5 (`NETWORK`): Monitoring Network Adequacy & Expansion Roadmap
