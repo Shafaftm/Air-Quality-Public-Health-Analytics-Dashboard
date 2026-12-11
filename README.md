@@ -3,9 +3,6 @@
 A decision-ready Google Looker Studio dashboard and Python analytics pipeline built for the **Gelar Rasa 2026 Data Analytics Competition** (*"From Roots to Clarity, Revealing Meaningful Insight Through Data"*). The project evaluates ambient air quality across Indonesia—from raw sensor telemetry and regulatory compliance to meteorological/spatial drivers, respiratory health outcomes, and monitoring network adequacy—helping stakeholders pinpoint where pollution concentrates, what drives it, who is most vulnerable, and where new monitoring stations should be prioritized.
 
 Dashboard link: https://datastudio.google.com/u/0/reporting/07a8fa65-d71e-43cb-aa74-858d81bc3d9c
-
-<img width="1920" height="1080" alt="Desain Tanpa Judul (12)" src="https://github.com/user-attachments/assets/dfb41273-f9c0-4f23-81e9-f61ddca712e7" />
-
 ---
 
 ## 1. Introduction
@@ -94,7 +91,7 @@ The cleaned outputs were structured into analysis-ready fact and summary tables 
 The Looker Studio report (`1280 × 800 px`) is organized into **five interactive pages** (`OVERVIEW`, `POLLUTION`, `IMPACT`, `VULNERABILITY`, `NETWORK`) equipped with cross-filtering and global filters (`Tahun`, `Pulau`, `Tipe Kawasan`, `Status Sensor`).
 
 ### Page 1 (`OVERVIEW`): Air Quality Baseline & Regulatory Compliance
-![Page 1 Overview](images/Page 1 Dashboard.png)
+<img width="962" height="596" alt="Page 1 Dashboard" src="https://github.com/user-attachments/assets/40d8d228-3c4e-4228-b132-159f70af85af" />
 
 * **Visuals & Purpose:** Four executive KPI cards, ISPU category 100% stacked bar chart by island, monthly $\text{PM}_{2.5}$ trend line (Jan 2024 – Jul 2026), and horizontal bar rankings by island and AQMS station.
 * **Key Insights:**
@@ -103,6 +100,8 @@ The Looker Studio report (`1280 × 800 px`) is organized into **five interactive
   * The top three most polluted stations are **`AQMS-BJB-01`** (**$102.1\ \mu\text{g/m}^3$**), **`AQMS-PLB-01`** (**$63.1\ \mu\text{g/m}^3$**), and **`AQMS-JKT-02`** (**$60.1\ \mu\text{g/m}^3$**), with mid-2026 monthly peaks reaching $\sim 140\ \mu\text{g/m}^3$.
 
 ### Page 2 (`POLLUTION`): Critical Temporal Patterns & Haze Episodes
+<img width="962" height="593" alt="Page 2 Dashboard" src="https://github.com/user-attachments/assets/021d6766-6593-4df3-8021-9a0e25c7819a" />
+
 * **Visuals & Purpose:** Critical-hour & extreme-peak KPI cards, `Island × Site Type` heatmap, 24-hour diurnal line chart by site typology, `Island × Month` calendar heatmap, and Aug–Oct dry-season haze escalation bar chart.
 * **Key Insights:**
   * National peak pollution occurs at **07:00 WIB** (**$49.12\ \mu\text{g/m}^3$**, $+22.5\%$ above the daily mean), driven by morning commuter traffic and nocturnal thermal inversion across 5 of 6 site typologies.
@@ -111,6 +110,8 @@ The Looker Studio report (`1280 × 800 px`) is organized into **five interactive
   * **Weekend Effect is negligible ($+0.17\%$):** Weekend mean ($41.39\ \mu\text{g/m}^3$) vs. weekday mean ($41.32\ \mu\text{g/m}^3$) shows no significant drop, proving pollution is heavily sustained by continuous industrial emissions and smoldering peatland fires.
 
 ### Page 3 (`Drivers` / Pollutant Determinants): Spatial, Traffic & Meteorological Factors
+<img width="962" height="594" alt="Page 3 Dashboard" src="https://github.com/user-attachments/assets/d16c0497-14c3-43e6-a3f1-1e5b3bceadec" />
+
 * **Visuals & Purpose:** Ranked factor-correlation bar chart (`|r_s|` with significance coding), multivariate `Distance to Road × Traffic Intensity vs. PM2.5` bubble-scatter plot, `Site Type` Mean vs. Median bar/combo chart, and inter-pollutant correlation bar chart.
 * **Key Insights:**
   * **Road proximity is the strongest spatial driver (`|r_s| = 0.60`, $r_s = -0.602, p = 0.0011$)**, followed by **traffic intensity (`|r_s| = 0.49`, $p = 0.011$)**. Stations within **$\le 40\text{ m}$** of major roads average **$48.1\ \mu\text{g/m}^3$** compared to **$32.6\ \mu\text{g/m}^3$** at $>40\text{ m}$ ($1.48\times$ higher).
@@ -119,6 +120,8 @@ The Looker Studio report (`1280 × 800 px`) is organized into **five interactive
   * $\text{PM}_{2.5}$ correlates moderately-to-strongly with combustion gases **$\text{NO}_2$ ($r_s = 0.511$)**, **$\text{CO}$ ($r_s = 0.452$)**, and **$\text{SO}_2$ ($r_s = 0.422$)**, while showing near-zero correlation with surface **$\text{O}_3$ ($r_s = 0.062$)** due to urban ozone titration ($\text{NO} + \text{O}_3 \rightarrow \text{NO}_2 + \text{O}_2$).
 
 ### Page 4 (`IMPACT` / `VULNERABILITY`): Public Health & Vulnerable Groups
+<img width="963" height="592" alt="Page 4 Dashboard" src="https://github.com/user-attachments/assets/53c2287b-621b-49db-8918-eac55881d698" />
+
 * **Visuals & Purpose:** Total deaths & ISPA KPI scorecards, geographic map of hospital respiratory case volume, Under-5 vs. Over-60 ISPA bar chart across $\text{PM}_{2.5}$ tiers, and multi-disease dose-response curve.
 * **Key Insights:**
   * Across the 27 referral hospitals, **411,284 ISPA cases** (under-5 & over-60) and **54,630 deaths** were recorded ($\sim 7.5$ ISPA cases per death).
@@ -126,6 +129,8 @@ The Looker Studio report (`1280 × 800 px`) is organized into **five interactive
   * Asthma, ISPA, and COPD cases climb up to **$\sim 5\times$ higher** at $\text{PM}_{2.5} \ge 100\ \mu\text{g/m}^3$ compared to the $0–10\ \mu\text{g/m}^3$ baseline, whereas cardiovascular admissions exhibit a gentler slope. *(Note: Findings represent observational facility-level associations rather than individual causal proof.)*
 
 ### Page 5 (`NETWORK`): Monitoring Network Adequacy & Expansion Roadmap
+<img width="965" height="593" alt="Page 5 Dashboard" src="https://github.com/user-attachments/assets/b02169cd-cde8-466c-9ab3-d5009b526445" />
+
 * **Visuals & Purpose:** National coverage & sparsity KPI cards, AQMS spatial coverage map, nearest-neighbor distance bar chart (with $50\text{ km}$ WMO benchmark line), expansion priority chart, and sensor operational reliability matrix (`% Valid Days` vs. `Mean Valid Hours/Day`).
 * **Key Insights:**
   * The network covers only **55.3% of Indonesia's provinces** (21 of 38 provinces, leaving **17 blind-spot provinces**) with a mean nearest-neighbor distance of **266.62 km**—far exceeding the **$50\text{ km}$** WMO representativeness reference.
