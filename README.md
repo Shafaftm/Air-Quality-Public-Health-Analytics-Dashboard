@@ -151,9 +151,6 @@ Indonesia's ambient air pollution burden exhibits a dual crisis: **chronic year-
 
 ## Project Contents
 * `src/` — Modular Python pipeline scripts (`01_audit.py` through `10_generate_findings.py`) for data auditing, cleaning, post-clean verification, and statistical EDA.
-* `outputs/gelar_rasa_full_pipeline_colab.py` — Consolidated end-to-end Python pipeline script.
-* `outputs/clean/` — Cleaned hourly, daily, health, IKU, haze-episode, and master station CSV datasets.
-* `outputs/eda/` — Statistical output tables (`t1_*` to `t5_*`) and diagnostic charts.
-* `outputs/Dataset_Dashboard_Gelar_Rasa_2026_Gabungan.xlsx` — Multi-sheet workbook feeding Google Looker Studio.
+* `/Dataset_Dashboard_Gelar_Rasa_2026_Gabungan.xlsx` — Multi-sheet workbook feeding Google Looker Studio.
 * dashboard/ — Dashboard screenshot.
 * `README.md` — Portfolio documentation.
