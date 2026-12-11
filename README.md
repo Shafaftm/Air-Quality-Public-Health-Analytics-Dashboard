@@ -133,9 +133,9 @@ The Looker Studio report (`1280 × 800 px`) is organized into **five interactive
 
 * **Visuals & Purpose:** National coverage & sparsity KPI cards, AQMS spatial coverage map, nearest-neighbor distance bar chart (with $50\text{ km}$ WMO benchmark line), expansion priority chart, and sensor operational reliability matrix (`% Valid Days` vs. `Mean Valid Hours/Day`).
 * **Key Insights:**
-  * The network covers only **55.3% of Indonesia's provinces** (21 of 38 provinces, leaving **17 blind-spot provinces**) with a mean nearest-neighbor distance of **266.62 km**—far exceeding the **$50\text{ km}$** WMO representativeness reference.
-  * Severe geographic imbalance exists: **Merauke (`AQMS-MER-01`)** is isolated **1,318.7 km** from Sorong (with Medan at $425\text{ km}$, Makassar $378\text{ km}$, Palu $360\text{ km}$), whereas **4 redundant proximity clusters ($<20\text{ km}$)** are concentrated in Jabodetabek (e.g., Gambir–Kelapa Gading $10.7\text{ km}$, Cilincing–Gambir $16.7\text{ km}$).
-  * Operational reliability lags outside Java: **Muaro Jambi (`JMB-02`)** logged **0% valid days** ($0.1\text{ hr/day}$) and **Merauke (`MER-01`)** only **0.2% valid days** ($4.8\text{ hr/day}$), compared to $>90\%$ uptime across most Javanese stations.
+  * The network covers only **55.3% of Indonesia's provinces** (21 of 38 provinces, leaving **17 blind-spot provinces**) with a mean nearest-neighbor distance of **266.62 km**—far exceeding the **50 km** WMO representativeness reference.
+  * Severe geographic imbalance exists: **Merauke (`AQMS-MER-01`)** is isolated **1,318.7 km** from Sorong (with Medan at 425 km, Makassar 378 km, Palu 360 km), whereas **4 redundant proximity clusters (<20 km)** are concentrated in Jabodetabek (e.g., Gambir–Kelapa Gading 10.7 km, Cilincing–Gambir 16.7 km).
+  * Operational reliability lags outside Java: **Muaro Jambi (`JMB-02`)** logged **0% valid days** (0.1 hr/day) and **Merauke (`MER-01`)** only **0.2% valid days** (4.8 hr/day), compared to >90% uptime across most Javanese stations.
 
 > **Interactive Dashboard:** Explore the live Google Looker Studio report here: [Airscape Indonesia Dashboard (Looker Studio)](https://datastudio.google.com/reporting/07a8fa65-d71e-43cb-aa74-858d81bc3d9c)
 
@@ -143,7 +143,7 @@ The Looker Studio report (`1280 × 800 px`) is organized into **five interactive
 
 ## 8. Conclusion
 
-Indonesia's ambient air pollution burden exhibits a dual crisis: **chronic year-round transport and industrial emissions** in urban Java and **escalating seasonal peatland haze** in Kalimantan and Sumatera (growing nearly $4.2\times$ from 126 station-days in 2024 to 527 in 2026). Because near-road proximity ($\le 40\text{ m}$) elevates $\text{PM}_{2.5}$ by $1.48\times$ and weekends show virtually no reduction ($+0.17\%$), traffic-only holiday restrictions are insufficient. Meanwhile, rising $\text{PM}_{2.5}$ significantly amplifies respiratory morbidity—especially a $4.4\times$ surge in toddler ISPA admissions—yet **17 provinces lack any AQMS monitoring** and key outer-island sensors suffer severe operational downtime.
+Indonesia's ambient air pollution burden exhibits a dual crisis: **chronic year-round transport and industrial emissions** in urban Java and **escalating seasonal peatland haze** in Kalimantan and Sumatera (growing nearly 42x from 126 station-days in 2024 to 527 in 2026). Because near-road proximity (<= 40 m) elevates PM2.5 by 1.48x and weekends show virtually no reduction (+0.17%), traffic-only holiday restrictions are insufficient. Meanwhile, rising PM2.5 significantly amplifies respiratory morbidity—especially a 4.4x surge in toddler ISPA admissions—yet **17 provinces lack any AQMS monitoring** and key outer-island sensors suffer severe operational downtime.
 
 ---
 
