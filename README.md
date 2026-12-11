@@ -94,6 +94,8 @@ The cleaned outputs were structured into analysis-ready fact and summary tables 
 The Looker Studio report (`1280 × 800 px`) is organized into **five interactive pages** (`OVERVIEW`, `POLLUTION`, `IMPACT`, `VULNERABILITY`, `NETWORK`) equipped with cross-filtering and global filters (`Tahun`, `Pulau`, `Tipe Kawasan`, `Status Sensor`).
 
 ### Page 1 (`OVERVIEW`): Air Quality Baseline & Regulatory Compliance
+![Page 1 Overview](images/Page 1 Dashboard.png)
+
 * **Visuals & Purpose:** Four executive KPI cards, ISPU category 100% stacked bar chart by island, monthly $\text{PM}_{2.5}$ trend line (Jan 2024 – Jul 2026), and horizontal bar rankings by island and AQMS station.
 * **Key Insights:**
   * Overall mean $\text{PM}_{2.5}$ stands at **$41.34\ \mu\text{g/m}^3$**, with **$16.95\%$** of observation days categorized as Unhealthy or worse and **$17.10\%$** exceeding the **$55\ \mu\text{g/m}^3$** national daily standard. Three stations fall into the *Kurang* (Poor) annual IKU category.
